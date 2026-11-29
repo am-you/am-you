@@ -3,7 +3,7 @@
 
 <p align="center">
   I connect applications, automate workflows, and keep data exchanges reliable.<br>
-  EDI platforms · Linux & Windows servers · Cloud · Automation · DevOps & DevSecOps
+  EDI platforms · Linux & Windows servers · Databases · Cloud · Monitoring · DevOps & DevSecOps
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ## 👋 About Me
 
-I work where systems meet: making sure orders, documents, and data move between partners and applications **correctly, on time, and with full visibility**. When something is done by hand more than twice, I script it, version it, and put it in a pipeline.
+I work where systems meet: making sure orders, documents, and data move between partners and applications **correctly, on time, and with full visibility**. When something is done by hand more than twice, I script it, version it, monitor it, and put it in a pipeline.
 
 ## 🔧 What I Do
 
@@ -23,7 +23,9 @@ I work where systems meet: making sure orders, documents, and data move between 
 |------|-------|
 | **EDI & Integration** | Administration of **IBM Sterling B2B Integrator** and **OpenText BizManager & Data Integrator**: partner onboarding, mapping, monitoring, troubleshooting, and keeping exchanges reliable |
 | **Systems Administration** | Linux servers (**RHEL**, Ubuntu, Debian), Windows Server, Active Directory, Group Policy, Microsoft 365 |
+| **Databases** | **Oracle Database** and **MongoDB**: querying, data investigation, backend support for integration platforms, and scripted reporting with **Oracle SQL Developer** |
 | **Cloud** | AWS and Azure: hosting, identity, networking, and automation of cloud resources |
+| **Monitoring & Observability** | **Centreon** and **Nagios** for infrastructure and service monitoring, **Grafana** and **Prometheus** for metrics, dashboards, and alerting |
 | **Automation** | PowerShell, Bash, and Python tooling that removes repetitive manual work |
 | **DevOps & Security** | Git workflows, CI/CD pipelines (GitHub Actions, GitLab CI/CD), and security checks built into delivery |
 | **Project & Planning Tools** | Microsoft Planner and Project automation |
@@ -33,12 +35,23 @@ I work where systems meet: making sure orders, documents, and data move between 
 | Language / Tool | What I use it for |
 |-----------------|-------------------|
 | **PowerShell** | AD user lifecycle (onboarding/offboarding), M365 admin via Microsoft Graph, bulk operations, reporting, scheduled maintenance |
-| **Python** | File and data processing, EDI/XML/JSON parsing and transformation, REST API integrations, log analysis, alerting |
+| **Python** | File and data processing, EDI/XML/JSON parsing and transformation, REST API integrations, database queries (Oracle, MongoDB), log analysis, alerting, custom monitoring checks |
 | **Bash / CLI** | Linux server administration, cron jobs, file transfer jobs, log handling, quick diagnostics |
+| **SQL / PL-SQL** | Oracle queries, data checks, reconciliation reports, and troubleshooting integration data |
 | **REST APIs & Microsoft Graph** | Connecting M365, Planner, and third-party systems |
 | **CI/CD** | GitHub Actions and GitLab CI/CD to lint, test, and deploy scripts |
 | **Task Scheduler / cron** | Running scripts reliably on schedules, on Windows and Linux |
 | **Regex · JSON · XML · CSV** | Parsing, validating, and reshaping data between formats |
+
+## 📊 Monitoring & Observability
+
+| Tool | What I use it for |
+|------|-------------------|
+| **Centreon** | Host and service monitoring, custom checks, notifications, and availability reporting |
+| **Nagios** | Plugin-based checks for servers, services, and processes, with alerting |
+| **Grafana** | Dashboards for infrastructure, integration flows, and business-facing KPIs |
+| **Prometheus** | Metrics collection and alert rules for servers and applications |
+| **Custom checks** | Python / Bash / PowerShell scripts exposing EDI queue depth, failed transmissions, and file age as metrics |
 
 <details>
 <summary><b>A taste of my style</b></summary>
@@ -79,6 +92,20 @@ Get-ADUser -Filter 'Enabled -eq $true' -Properties LastLogonDate |
 ![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-FF6600?style=flat-square)
 
+**Databases**
+
+![Oracle Database](https://img.shields.io/badge/Oracle_Database-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Oracle SQL Developer](https://img.shields.io/badge/Oracle_SQL_Developer-C74634?style=flat-square)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+
+**Monitoring & Observability**
+
+![Centreon](https://img.shields.io/badge/Centreon-00A1DE?style=flat-square)
+![Nagios](https://img.shields.io/badge/Nagios-1B1B1B?style=flat-square)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+
 **Scripting & DevOps**
 
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
@@ -91,7 +118,7 @@ Get-ADUser -Filter 'Enabled -eq $true' -Properties LastLogonDate |
 
 ## 🔭 Currently Exploring
 
-`Infrastructure as Code` · `DevSecOps` · `CI/CD pipelines` · `Secrets management` · `Monitoring & observability` · `EDI modernization` · `Power Platform`
+`Infrastructure as Code` · `DevSecOps` · `CI/CD pipelines` · `Secrets management` · `Observability` · `EDI modernization` · `Power Platform`
 
 ---
 
