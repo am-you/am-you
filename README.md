@@ -1,5 +1,5 @@
 <h1 align="center">Amine Youssfi</h1>
-<h3 align="center">Systems & EDI Administrator · Automation & DevOps</h3>
+<h3 align="center">Systems & EDI Administrator · Automation · DevOps (certification in progress)</h3>
 
 <p align="center">
   I connect applications, automate workflows, and keep data exchanges reliable.<br>
@@ -15,7 +15,9 @@
 
 ## 👋 About Me
 
-I work where systems meet: making sure orders, documents, and data move between partners and applications **correctly, on time, and with full visibility**. When something is done by hand more than twice, I script it, version it, monitor it, and put it in a pipeline.
+I work where systems meet: making sure orders, documents, and data move between partners and applications **correctly, on time, and with full visibility**. After years of running EDI and infrastructure platforms, I am formalizing my DevOps practice (CI/CD, containers, Infrastructure as Code, observability) and applying it to the kind of systems I know best: integration platforms and enterprise infrastructure.
+
+When something is done by hand more than twice, I script it, version it, monitor it, and put it in a pipeline.
 
 ## 🔧 What I Do
 
@@ -27,8 +29,24 @@ I work where systems meet: making sure orders, documents, and data move between 
 | **Cloud** | AWS and Azure: hosting, identity, networking, and automation of cloud resources |
 | **Monitoring & Observability** | **Centreon** and **Nagios** for infrastructure and service monitoring, **Grafana** and **Prometheus** for metrics, dashboards, and alerting |
 | **Automation** | PowerShell, Bash, and Python tooling that removes repetitive manual work |
-| **DevOps & Security** | Git workflows, CI/CD pipelines (GitHub Actions, GitLab CI/CD), and security checks built into delivery |
+| **DevOps & DevSecOps** | Git workflows, CI/CD pipelines (GitLab CI/CD, GitHub Actions), containers, Infrastructure as Code, and security checks built into delivery |
 | **Project & Planning Tools** | Microsoft Planner and Project automation |
+
+## 🎓 Currently Training: DevOps Expert Path
+
+Completing a project-based **DevOps Expert** program (OpenClassrooms), expected completion **March 2027**. Each module is applied to real-world scenarios like integration platforms, scripted administration, and monitoring.
+
+| Module | Skills | Status |
+|--------|--------|--------|
+| DevOps foundations | DevOps culture, tooling landscape, workflow | ✅ Validated |
+| Testing & improving an existing application | Test strategy, quality, code improvement | ✅ Validated |
+| Piloting a software solution | Agile delivery, planning, stakeholder management | 🔄 In progress |
+| CI/CD with **GitLab, Docker, Kubernetes** | Pipelines, containerization, orchestration | ⏳ Upcoming |
+| IaC with **Terraform, Ansible** and an **ELK** stack | Provisioning, configuration management, centralized logging | ⏳ Upcoming |
+| Managing a DevOps approach | Practices, metrics, continuous improvement | ⏳ Upcoming |
+| Infrastructure & stack analysis | Audit, solution design | ⏳ Upcoming |
+| Leading DevOps teams | Team management, collaboration, coaching | ⏳ Upcoming |
+| DevOps strategy | Assessing current infrastructure, designing a roadmap | ⏳ Upcoming |
 
 ## ⚙️ Scripting & Automation
 
@@ -39,7 +57,7 @@ I work where systems meet: making sure orders, documents, and data move between 
 | **Bash / CLI** | Linux server administration, cron jobs, file transfer jobs, log handling, quick diagnostics |
 | **SQL / PL-SQL** | Oracle queries, data checks, reconciliation reports, and troubleshooting integration data |
 | **REST APIs & Microsoft Graph** | Connecting M365, Planner, and third-party systems |
-| **CI/CD** | GitHub Actions and GitLab CI/CD to lint, test, and deploy scripts |
+| **CI/CD** | GitLab CI/CD and GitHub Actions to lint, test, and deploy scripts |
 | **Task Scheduler / cron** | Running scripts reliably on schedules, on Windows and Linux |
 | **Regex · JSON · XML · CSV** | Parsing, validating, and reshaping data between formats |
 
@@ -51,6 +69,7 @@ I work where systems meet: making sure orders, documents, and data move between 
 | **Nagios** | Plugin-based checks for servers, services, and processes, with alerting |
 | **Grafana** | Dashboards for infrastructure, integration flows, and business-facing KPIs |
 | **Prometheus** | Metrics collection and alert rules for servers and applications |
+| **ELK Stack** *(learning)* | Centralized logging and search for infrastructure and integration logs |
 | **Custom checks** | Python / Bash / PowerShell scripts exposing EDI queue depth, failed transmissions, and file age as metrics |
 
 <details>
@@ -116,9 +135,17 @@ Get-ADUser -Filter 'Enabled -eq $true' -Properties LastLogonDate |
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 ![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 
+**Currently Learning (DevOps Expert path)**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![ELK Stack](https://img.shields.io/badge/ELK_Stack-005571?style=flat-square&logo=elastic&logoColor=white)
+
 ## 🔭 Currently Exploring
 
-`Infrastructure as Code` · `DevSecOps` · `CI/CD pipelines` · `Secrets management` · `Observability` · `EDI modernization` · `Power Platform`
+`Containers & Kubernetes` · `Infrastructure as Code` · `DevSecOps` · `Centralized logging (ELK)` · `Secrets management` · `EDI modernization` · `Power Platform`
 
 ---
 
